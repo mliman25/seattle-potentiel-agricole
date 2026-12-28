@@ -1,0 +1,21 @@
+# Données brutes volumineuses
+*.csv
+*.shp
+*.dbf
+*.shx
+*.prj
+*.cpg
+*.sbn
+*.sbx
+*.xml
+*.zip
+
+# Documents locaux
+*.xlsx
+*.docx
+*.pdf
+
+# Fichiers temporaires Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
